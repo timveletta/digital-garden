@@ -2,8 +2,4 @@
 aliases:
   - index
 ---
-This is your new *vault*.
-
-Make a note of something, or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!
-
-When you are ready, delete this note and make the vault your own.
+Welcome to my digital garden, my little corner of the internet where I organise my thoughts, notes on concepts I have learnt and reviews of things I enjoy. It is a space where I get to be more intentional about how I consume content while also providing something I can refer back to later on.
