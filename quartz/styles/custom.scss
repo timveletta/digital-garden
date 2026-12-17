@@ -14,3 +14,29 @@
   line-height: 1.5;
   white-space: nowrap;
 }
+
+// On phones, put the menu button and title on one row, and search and the buttons on the next
+@media all and (width <= 600px) {
+  .page > #quartz-body .sidebar.left {
+    flex-wrap: wrap;
+    row-gap: 0.75rem;
+
+    & > .page-title {
+      flex: 1 1 0;
+      min-width: 0;
+      font-size: 1.35rem;
+    }
+
+    & > .mobile-only {
+      display: none;
+    }
+
+    & > .flex-component {
+      flex: 1 0 100%;
+    }
+
+    & .search {
+      max-width: none;
+    }
+  }
+}
