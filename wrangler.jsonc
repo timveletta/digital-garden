@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "digital-garden",
+  "compatibility_date": "2026-12-17",
+  // Static site only: serve the output of `npx quartz build`
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+  },
+}
