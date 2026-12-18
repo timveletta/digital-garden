@@ -4,4 +4,4 @@ Instead we purposely go out of our way to build something extraordinary that han
 
 So often we could just get something off the shelf.
 
-*At a past workplace I've had to maintain a Next.js system with a custom routing layer - why are you using Next.js, and a CMS built completely from scratch - like there aren't enough of them to choose from.
+*At a past workplace I've had to maintain a Next.js system with a custom routing layer - why are you using Next.js, and a CMS built completely from scratch - like there aren't enough of them to choose from.*
