@@ -1,4 +1,4 @@
-#board-games #tcg 
+#boardgames #tcg 
 
 My favourite game.
 

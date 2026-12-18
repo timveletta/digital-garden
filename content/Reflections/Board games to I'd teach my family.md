@@ -1,4 +1,4 @@
-#board-games
+#boardgames
 
 These games are enjoyable and easy to pick up that I would teach them to my family.
 

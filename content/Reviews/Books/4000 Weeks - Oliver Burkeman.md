@@ -1,3 +1,5 @@
+#books 
+
 The entire premise of this book is to embrace the finitude of life as the average human lifespan is about 4,000 weeks. It forms a rebuttal to a lot of conventional productivity advice, arguing that it is a trap and that the more you get done, the more you have to do which feels apt given advances in AI and its impact on work.
 
 > "The real problem isn't that you have too much to do. It's that you're treating your time as something to be mastered, rather than as the medium in which you live."
