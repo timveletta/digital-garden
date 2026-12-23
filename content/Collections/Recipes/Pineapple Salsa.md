@@ -1,3 +1,6 @@
+---
+status: Fully Grown
+---
 This goes great with any pork based tacos.
 
 1 pineapple - diced quite small

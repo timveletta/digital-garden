@@ -1,6 +1,7 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import * as ExternalPlugin from "./.quartz/plugins"
 import GardenDates from "./quartz/components/GardenDates"
+import NoteStatus from "./quartz/components/NoteStatus"
 
 // Sidebar order: the welcome page first, then folders, then notes, each by title.
 // Tags are added after the title, each marked with an invisible U+2063 character that
@@ -65,8 +66,8 @@ config.plugins.transformers.push({
 })
 export default config
 
-// Show when each note was planted and last tended, below its title and reading time
+// Below the title and reading time, show each note's status and when it was planted and tended
 const { defaults } = await loadQuartzLayout()
 export const layout = await loadQuartzLayout({
-  defaults: { beforeBody: [...(defaults.beforeBody ?? []), GardenDates] },
+  defaults: { beforeBody: [...(defaults.beforeBody ?? []), NoteStatus, GardenDates] },
 })
