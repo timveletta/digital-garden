@@ -10,6 +10,8 @@ configuration:
     - private
     - templates
     - .obsidian
+    - Uncategorised
+    - Attachments
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
