@@ -1,3 +1,7 @@
+---
+created: 2026-12-17T13:48
+updated: 2026-12-17T13:48
+---
 #chess
 
 This one I picked up reading Levy Rozman's new book [How to Win At Chess](https://www.goodreads.com/en/book/show/125107160%20%22How%20to%20Win%20at%20Chess%22) and talks about dealing with chess endgames where you have a King and Queen or Rook versus a solitary King. Its a situation I have struggled with in the past, often causing stalemates, but the concept of **Knight Opposition** is key to closing out this winning position.

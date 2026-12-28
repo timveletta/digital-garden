@@ -1,5 +1,7 @@
 ---
 status: Seedling
+created: 2026-12-24T11:39
+updated: 2026-12-24T12:08
 ---
 #boardgames 
 

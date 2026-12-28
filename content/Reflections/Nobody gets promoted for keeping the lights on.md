@@ -1,3 +1,7 @@
+---
+created: 2026-12-18T14:54
+updated: 2026-12-18T22:35
+---
 #tech
 
 The incentives for getting promoted as a software engineer are all wrong. We should build boring products that do a job but nobody ever exceeds expectations by doing so. 

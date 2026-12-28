@@ -1,3 +1,7 @@
+---
+created: 2026-12-18T16:48
+updated: 2026-12-18T17:28
+---
 I am by no means good at this yet but I am working on reducing my phone screentime to be more present. Here are some of the things that have worked for me:
 
 - Flip your phone over so you can't see the screen.
